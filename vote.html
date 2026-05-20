@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vote</title>
+
+  <style>
+    /* Page Centering */
+   body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+
+  background: url("vote.png") no-repeat center center/cover;
+}
+
+    /* Vote Box */
+    .vote-box {
+      background: rgba(255,255,255,0.9);
+      padding: 30px;
+      border-radius: 15px;
+      text-align: center;
+      width: 400px;
+      border: 1px solid rgba(0,0,0,0.1);
+      color: rgb(61, 35, 6);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    /* Candidate Row */
+    .candidate {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 12px 0;
+      cursor: pointer;
+      padding: 8px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .candidate:hover {
+      background: rgba(0,0,0,0.05);
+    }
+
+    /* Candidate Image */
+    .candidate img {
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #ddd;
+    }
+
+    /* Radio Button */
+    .candidate input {
+      transform: scale(1.2);
+    }
+
+    /* Button */
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      border: none;
+      background: #4CAF50;
+      color: white;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background: #45a049;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <div class="vote-box">
+    <h2>Select Your Candidate</h2>
+
+    <form action="vote.php" method="POST">
+
+      <label class="candidate">
+        <input type="radio" name="candidate" value="Abiy Ahmed">
+        <img src="abiy.png" alt="Abiy">
+        <span>Abiy Ahmed 🌾</span>
+      </label>
+
+      <label class="candidate">
+        <input type="radio" name="candidate" value="DebrTsion">
+        <img src="deb.png" alt="DebrTsion">
+        <span>DebrTsion ⚽</span>
+      </label>
+
+      <label class="candidate">
+        <input type="radio" name="candidate" value="Jawar Mohammed">
+        <img src="jaw.png" alt="Jawar">
+        <span>Jawar Mohammed 🎯</span>
+      </label>
+
+      <label class="candidate">
+        <input type="radio" name="candidate" value="Berhanu Nega">
+        <img src="bire.png" alt="Berhanu">
+        <span>Berhanu Nega 📢</span>
+      </label>
+
+      <button type="submit">Vote</button>
+
+    </form>
+  </div>
+
+</body>
+</html>

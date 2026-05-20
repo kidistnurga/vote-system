@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Voting Results</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+  h2{ 
+    text-align: center;
+    margin: 10px;
+    font-size: 40px;
+  }
+  #resultTable{
+    padding: 10px;
+    border: 1px solid rgb(241, 184, 184);
+    border-width: 5px;
+  }
+ 
+   #voteChart{
+    margin: 100px;
+  background: rgba(12, 12, 12, 0.2);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px); /* for Safari */}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <h2>Voting Results</h2>
+
+  <!-- Table for vote counts -->
+  <table id="resultTable" border="1" cellspacing="0" cellpadding="5" style="padding: 5px; border: 1px solid rgb(241, 184, 184); border-width: 5px; margin: 5px;" >
+    <thead>
+      <tr>
+        <th style="padding: 5px; ">Candidate</th>
+        <th>Total Votes</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- JS will fill this -->
+    </tbody>
+  </table>
+
+  <!-- Winner will appear here -->
+  <div id="winnerDiv" style="margin-top:20px;font-weight:bold;font-size:18px;"></div>
+
+  <!-- Chart -->
+  <canvas id="voteChart" width="200" height="100" style="margin-top:30px;"></canvas>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

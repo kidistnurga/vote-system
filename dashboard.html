@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Voter Dashboard</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+.container{
+    max-width: 700px;
+    margin: auto;
+    text-align: center;
+}
+
+.menu button{
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.box{
+    display: none;
+    background: #f4f4f4;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 8px;
+    text-align: left;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2> Voter Dashboard</h2>
+<p>Welcome to the voting system services</p>
+
+<!-- SERVICE BUTTONS -->
+<div class="menu">
+
+    <button onclick="showSection('rules')"> Voting Rules</button>
+
+    <button onclick="showSection('support')">Help & Support</button>
+
+    <button onclick="showSection('contact')">Contact Info</button>
+
+    <button onclick="showSection('settings')"> Settings</button>
+
+    <button onclick="logout()">Logout</button>
+
+</div>
+
+<!-- RULES -->
+<div id="rules" class="box">
+    <h3>Voting Rules</h3>
+    <ul>
+        <li>Each voter can vote only once</li>
+        <li>Do not share your voter credentials</li>
+        <li>Votes cannot be changed after submission</li>
+        <li>Use the system honestly and fairly</li>
+    </ul>
+</div>
+
+<!-- SUPPORT -->
+<div id="support" class="box">
+    <h3>🆘 Help & Support</h3>
+    <p>If you are confused:</p>
+    <ul>
+        <li>Login again if system does not respond</li>
+        <li>Check your voter code carefully</li>
+        <li>Contact admin if you face errors</li>
+    </ul>
+</div>
+
+<!-- CONTACT -->
+<div id="contact" class="box">
+    <h3>📞 Contact Info</h3>
+    <p><b>Email:</b> support@votingsystem.com</p>
+    <p><b>Phone:</b> +251-900-000-000</p>
+    <p><b>Location:</b> Ethiopia Voting Center</p>
+</div>
+
+<!-- SETTINGS -->
+<div id="settings" class="box">
+    <h3>⚙ Settings</h3>
+    <ul>
+        <li>Change password (coming soon)</li>
+        <li>Update profile (coming soon)</li>
+        <li>Notification settings (coming soon)</li>
+    </ul>
+</div>
+
+</div>
+
+<!-- SCRIPT -->
+<script>
+function showSection(id){
+    let sections = document.querySelectorAll(".box");
+
+    sections.forEach(sec => {
+        sec.style.display = "none";
+    });
+
+    document.getElementById(id).style.display = "block";
+}
+
+function logout(){
+    window.location.href = "logout.php";
+}
+</script>
+
+</body>
+</html>

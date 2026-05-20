@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Register</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+/* MAIN CONTAINER */
+.container {
+    width: 80%;
+    margin: auto;
+    color: rgb(189, 11, 11);
+}
+
+/* FORM LAYOUT (2 COLUMNS) */
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+/* EACH COLUMN */
+.form-col {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* INPUT STYLE */
+.form-col input {
+    margin-bottom: 10px;
+    padding: 8px;
+}
+
+/* RADIO */
+.gender {
+    margin-bottom: 10px;
+ 
+}
+
+/* BUTTON */
+button {
+    margin-top: 20px;
+    padding: 10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Voter Registration</h2>
+
+<form action="register.php" method="POST">
+
+<div class="form-row">
+
+    <!-- LEFT COLUMN -->
+    <div class="form-col">
+
+        <input type="text" name="first_name" placeholder="First Name" required>
+        <input type="text" name="middle_name" placeholder="Middle Name" required>
+        <input type="text" name="last_name" placeholder="Last Name" required>
+
+        <input type="text" name="phone" placeholder="+2519XXXXXXXX" required>
+        <input type="number" name="age" placeholder="Age" required>
+
+        <!-- SEX -->
+        <div class="gender">
+            <input type="text" name="sex" placeholder="gender" required> 
+        </div>
+
+    </div>
+
+    <!-- RIGHT COLUMN -->
+    <div class="form-col">
+
+        <input type="text" name="nationality" placeholder="Nationality" required>
+        <input type="text" name="fan_id" placeholder="FAN or Kebele ID" required>
+
+        <input type="text" name="country" placeholder="Country">
+        <input type="text" name="city" placeholder="City">
+
+        <input type="email" name="email" placeholder="Optional Email">
+
+        <input type="password" name="password" placeholder="Password (4-10 chars)" required>
+
+    </div>
+
+</div>
+
+<button type="submit">Register</button>
+
+</form>
+
+<br>
+
+<br><br>
+
+</div>
+
+</body>
+</html>

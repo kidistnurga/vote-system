@@ -1,0 +1,107 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* BODY BACKGROUND */
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    /* 🔥 background image */
+    background: url('vote.png') no-repeat center center fixed;
+    background-size: cover;
+
+    min-height: 100vh;
+}
+
+/* 🔥 FULL PAGE BLUR LAYER */
+.bg-blur{
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+
+    backdrop-filter: blur(100px);
+    -webkit-backdrop-filter: blur(100px);
+
+    background: rgba(0,0,0,0.3);
+
+    z-index: 0;
+}
+
+/* MAIN CONTAINER */
+
+
+/* TITLE */
+.container h2{
+    color: rgb(74, 44, 3);
+    margin-bottom: 10px;
+}
+
+/* INPUTS */
+input{
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    width: 100%;
+    border-radius: 5px;
+    border: none;
+}
+
+/* BUTTON */
+button{
+    padding: 10px;
+    margin-top: 10px;
+    width: 100%;
+    background: #2563eb;
+    color: rgb(249, 204, 204);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* BUTTON HOVER */
+button:hover{
+    background: #1d4ed8;
+}
+
+/* LOGIN LINK */
+.log{
+    color: rgb(94, 55, 5);
+    display: block;
+    margin-top: 10px;
+}
+
+/* CANDIDATE CARD */
+.candidate{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin:10px;
+    padding:10px;
+    background:#acc8ef;
+    border-radius:5px;
+    height:100px;
+}
+
+/* CANDIDATE IMAGE */
+.candidate img{
+    width:60px;
+    border-radius:50%;
+}
+
+/* TOP BUTTON BAR */
+.btn{
+    display:flex;
+    justify-content: flex-end;
+    gap: 20px;
+    width: 100%;
+    align-items: center;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+}

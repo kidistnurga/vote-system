@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.center-page {
+  display: flex;
+  justify-content: center;   /* horizontal center */
+  align-items: center;       /* vertical center */
+  height: 100vh;
+}
+
+.center-page .container {
+  position: relative;
+  z-index: 1;
+  background: rgba(255,255,255,0.15);
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  width: 400px;
+  border: 1px solid rgba(255,255,255,0.2);
+  color: rgb(61, 35, 6);
+}</style>
+</head>
+
+<body class="center-page">
+
+<div class="container">
+<h2>Login</h2>
+
+<form action="login.php" method="POST">
+
+  <input class="input" type="text" name="voter_code" placeholder="Voter Code" required>
+
+  <input class="input" type="text" name="first_name" placeholder="First Name" required>
+
+  <input class="input" type="password" name="password" placeholder="Password" required>
+
+  <button class="input" type="submit">Login</button>
+
+</form>
+
+<br>
+
+<a href="forgot.html">
+    <button type="button">Forgot Voter Code?</button>
+</a>
+
+</div>
+
+</body>
+</html>
